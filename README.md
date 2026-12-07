@@ -2,9 +2,8 @@
 
 Welcome to Mini Playtime!
 
-Mini Playtime is a fictional electronic and
-music festival management project created
-using Python.
+Mini Playtime is a fictional electronic and music 
+festival management project created using Python.
 
 # Festival Information
 
@@ -16,7 +15,7 @@ using Python.
 
 # Festival Stages
 
-1. Main Stage - Hip-hop / Pop
+1. Main Stage - Rock
 2. Naaglihats - Electro
 3. Bunkr - Techno
 
@@ -28,8 +27,5 @@ using Python.
 - Explore music genres
 - Purchase festival tickets
 - Choose transportation
-- Book accommodation
-- Create a personal artist schedule
 - Calculate booking expenses
 - Save booking information
-
