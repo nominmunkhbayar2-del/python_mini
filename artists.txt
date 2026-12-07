@@ -1,0 +1,43 @@
+Artist,Stage,Genre,Start,End
+Nick The Record,Main Stage,House,15:00,16:00
+Lipelis,Main Stage,House,16:00,17:00
+Alex Kassian,Main Stage,House,17:00,18:00
+The Compass,Main Stage,Rock,18:00,19:00
+Night Train,Main Stage,Rock,19:00,20:00
+Fire,Main Stage,Rock,20:00,21:00
+Starfish,Main Stage,Rock,21:00,22:00
+The Tourists,Main Stage,Rock,22:00,23:00
+The Lemons,Main Stage,Rock,23:00,00:00
+Haranga,Main Stage,Rock,00:00,01:00
+Hurd,Main Stage,Rock,01:00,02:00
+Molchat Doma,Main Stage,Rock,02:00,03:00
+Nisvanis,Main Stage,Rock,03:00,04:00
+Mxrningstar,Main Stage,Rock,04:00,05:00
+Mara,Naaglihats,House,15:00,16:00
+Bodikhuu,Naaglihats,House,16:00,17:00
+TMK,Naaglihats,House,17:00,18:00
+Helena Hauff,Naaglihats,Electro,18:00,19:00
+Ellen Allien,Naaglihats,Electro,19:00,20:00
+Aisha Devi,Naaglihats,Electro,20:00,21:00
+JASSS,Naaglihats,Electro,21:00,22:00
+Aurora Halal,Naaglihats,Electro,22:00,23:00
+Jennifer Cardini,Naaglihats,Electro,23:00,00:00
+Albert van Abbe,Naaglihats,Electro,00:00,01:00
+Pariah,Naaglihats,Electro,01:00,02:00
+DJ Stungray 313,Naaglihats,Electro,02:00,03:00
+Jesse You,Naaglihats,Electro,03:00,04:00
+Identified Patient,Naaglihats,Electro,04:00,05:00
+Gerlee Merlee,Bunkr,House,15:00,16:00
+Deez,Bunkr,House,16:00,17:00
+Tuvshin,Bunkr,House,17:00,18:00
+Ben Klock,Bunkr,Techno,18:00,19:00
+Marcel Dettmann,Bunkr,Techno,19:00,20:00
+I Hate Models,Bunkr,Techno,20:00,21:00
+Kobosil,Bunkr,Techno,21:00,22:00
+Rikhter,Bunkr,Techno,22:00,23:00
+Anetha,Bunkr,Techno,23:00,00:00
+Dasha Rush,Bunkr,Techno,00:00,01:00
+Klangkuenstler,Bunkr,Techno,01:00,02:00
+Mama Snake,Bunkr,Techno,02:00,03:00
+Vitess,Bunkr,Techno,03:00,04:00
+Giin,Bunkr,Techno,04:00,05:00
