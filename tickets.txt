@@ -1,4 +1,4 @@
 Ticket,Price
-Regular,80000
-VIP,150000
-Backstage,250000
+Regular,100000
+VIP,200000
+Backstage,300000
