@@ -25,7 +25,7 @@ def artist_unshih():
     return artists
 
 
-# 2. SHOW FESTIVAL LINEUP
+# 2. SHOW LINEUP
 
 def lineup_haruulah(artists):
 
