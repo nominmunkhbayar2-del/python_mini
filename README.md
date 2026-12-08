@@ -13,7 +13,7 @@ festival management project created using Python.
 - Stages: 3
 - Artists: 42
 
-# Festival Stages
+# Festival Stages - Genres
 
 1. Main Stage - Rock
 2. Naaglihats - Electro
